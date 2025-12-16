@@ -1,0 +1,4 @@
+gradio
+pdfplumber
+python-dotenv
+openai
